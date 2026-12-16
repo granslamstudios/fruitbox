@@ -1,10 +1,8 @@
-# Slarmoo's Box
+# FruitBox
 
-Slarmoo's Box is an online tool for sketching and sharing instrumental music.
-You can find it [here](https://github.com/slarmoo/slarmoosbox/).
-It is a modification of [Ultrabox](https://ultraabox.github.io), which is a modification of [JummBox](https://github.com/jummbus/jummbox), which inturn is a modification of the [original BeepBox](https://beepbox.co).
+Fruit Box is an online tool for sketching and sharing instrumental music.
 
-Slarmoo's Box is a mod of Ultrabox that aims to advance Beepbox's capabilities. Feel free to contribute!
+Fruit Box is a modification of Slarmoo’s Box. Adds FLP support, sf2 importing, new effects, and differently sized notes to be placed at the same place.
 
 
 All song data is packaged into the URL at the top of your browser. When you make
@@ -12,7 +10,7 @@ changes to the song, the URL is updated to reflect your changes. When you are
 satisfied with your song, just copy and paste the URL to save and share your
 song!
 
-Slarmoo's Box, as well as the beepmods which it's based on, are free projects. If you ever feel so inclined, please support the original creator, [John Nesky](http://www.johnnesky.com/), via
+If you ever feel so inclined, please support the original creator, [John Nesky](http://www.johnnesky.com/), via
 [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=QZJTX9GRYEV9N&currency_code=USD)!
 
 ## Compiling
