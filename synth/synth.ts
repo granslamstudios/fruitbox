@@ -7,6 +7,13 @@ import { Deque } from "./Deque";
 import { events } from "../global/Events";
 import { FilterCoefficients, FrequencyResponse, DynamicBiquadFilter, warpInfinityToNyquist } from "./filtering";
 import { xxHash32 } from "js-xxhash";
+import { WorkletSynthesizer } from "spessasynth_lib";
+
+// Inside the Synth class initialization:
+await this.audioCtx.audioWorklet.addModule("./spessasynth_processor.min.js");
+const spessaSynth = new WorkletSynthesizer(this.audioCtx);
+spessaSynth.connect(this.audioCtx.destination);
+
 
 declare global {
     interface Window {
